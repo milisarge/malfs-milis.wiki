@@ -5,4 +5,5 @@ Ayrıca her türlü katkıda bulunmak isteyenler için bulunmaz bir türkçe aç
 
 
 
-iletişim: milisarge@gmail.com
+iletişim: milisarge@gmail.com 
+          irc.freenode.net #milisarge kanalı
