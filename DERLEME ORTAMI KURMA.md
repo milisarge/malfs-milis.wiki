@@ -1,35 +1,47 @@
-ikili paketleri kullanarak rootfs(temel sistem) yapmak için:
+#temel derleme ortamının kurulması(rootfs yapmak)
 
-milis kaynak kodları yerele klonlanır ve içine gidilir.
+cd /sources/milis.git
 
-cd /opt/milis
+mkdir -p /mnt/lfs
+
+export LFS=/mnt/lfs
 
 ./lfs-mekanizma -ia
 
-/opt/milis/MPS/ dizini altında temel ikili paketler olacaktır.
+cd /paketler/temel/
 
-cp talimatname/temel/derleme.sira /opt/milis/MPS/temel.paketler
+sirali_kur /root/talimatname/temel/derleme.sira /mnt/lfs/
 
-cd /opt/milis/MPS/
+cd /paketler/temelek/
 
-mps -okl temel.paketler
+mps -k git#2.7.1-x86_64.mps.lz -kok /mnt/lfs
 
-git paketinin kurulması
-
-mps -k2 git#2.7.1-x86_64.mps.lz 
-
-ldconfig -r /mnt/lfs
-
-cd -
+cd /sources/milis.git
 
 ./lfs-mekanizma -cg
 
-ilk temel derleme ortamına girildiğinde temel durumun tarihçesi alınır.
+cd /tmp
 
-asagıdaki komut derleme ortamında çalıştırılır.
+rm *.PRE
+
+for i in *.POST; do bash "$i"; done
+
+//sorunsuz calisirsa kur-kos betikleri silinebilir.
+
+rm *.POST
 
 mps -trot
 
-aşağıdaki komut çalıştırıldığında temel paket tarihçesi (temel-pkvt.tar.lz)görülmelidir.
+//temek paket veritabanı yedeğini görmek için
 
 mps -trl
+
+//derleme ortamı hazırlanmış olur.istediğimiz zaman "./lfs-mekanizma -cg" komutu ile ortama girebiliriz.
+
+exit
+
+./lfs-mekanizma -ui
+
+//yaptıktan sonra ortamı taşınabilir sıkıştırma yapabiliriz.
+
+mksquashfs /mnt/lfs milis_derlemeortami.sfs -comp xz
