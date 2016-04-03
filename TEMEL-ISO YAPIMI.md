@@ -1,4 +1,4 @@
-#temel iso yapmak(minimal iso)
+//temel iso yapmak(minimal iso)
 
 cd /sources/milis.git
 

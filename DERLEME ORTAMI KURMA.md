@@ -1,4 +1,4 @@
-#temel derleme ortamının kurulması(rootfs yapmak)
+//temel derleme ortamının kurulması(rootfs yapmak)
 
 cd /sources/milis.git
 
