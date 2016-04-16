@@ -1,3 +1,10 @@
+//Bu yönergeyi takip ederek herhangi bir linux ortamından milis ortamını oluşturabilirsiniz.
+//Gerekli Paketler:lzip,squash-tools(mksquashfs),syslinux-tools(isohybrid)
+
+//milis klonlanır ve dizine girilir.
+
+git clone https://github.com/milisarge/malfs-milis && cd malfs-milis
+
 //milis sisteminin kurulabilmesi için öndosyalar ve gerekli ayarlar yapılır.
 
 ./lfs-mekanizma -ia
