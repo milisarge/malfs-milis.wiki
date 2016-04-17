@@ -38,10 +38,15 @@ for i in *.POST; do bash "$i"; done
 
 for i in *.POST; do bash "$i"; done
 
-
 //sorunsuz calisirsa kur-kos betikleri silinebilir.
 
 rm *.POST
+
+bash /root/talimatname/genel/openbox/openbox.kur-kos
+
+cp -R /etc/xdg/openbox/ /root/.config/  
+
+obmenu-generator -s -i
 
 //initrd yapmak için
 
