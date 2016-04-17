@@ -1,4 +1,5 @@
 //Bu yönergeyi takip ederek herhangi bir linux ortamından milis ortamını oluşturabilirsiniz.
+
 //Gerekli Paketler:lzip,squash-tools(mksquashfs),syslinux-tools(isohybrid)
 
 //milis klonlanır ve dizine girilir.
