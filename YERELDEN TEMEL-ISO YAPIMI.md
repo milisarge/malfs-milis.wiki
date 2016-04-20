@@ -1,3 +1,5 @@
+//Gerekli Paketler:lzip,squash-tools(mksquashfs),syslinux-utils(isohybrid),genisoimage
+
 //temel iso yapmak(minimal iso)
 
 cd /sources/milis.git
