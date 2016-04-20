@@ -1,4 +1,4 @@
-//Gerekli Paketler:lzip,squash-tools(mksquashfs),syslinux-utils(isohybrid),genisoimage
+//Gerekli Paketler:lzip,squashfs-tools(mksquashfs),syslinux-utils(isohybrid),genisoimage
 
 //temel iso yapmak(minimal iso)
 
