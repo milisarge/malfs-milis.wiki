@@ -20,6 +20,10 @@ unsquashfs milis-bootstrap2016-04-21.sfs && mv squashfs-root lfs && cd -
 
 //yukarıdaki komuttan sonra işlemler chroot içinde olacak!
 
+mps -Ggit
+
+//paket sunucuyu ayarlayın /root/bin/mps içinde "sunucu="
+
 mps -G
 
 mps -kuruld /root/talimatname/temel-ek/derleme.sira
