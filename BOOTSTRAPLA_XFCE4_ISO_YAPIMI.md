@@ -28,6 +28,8 @@ mps -G
 
 mps -kuruld /root/talimatname/temel-ek/derleme.sira
 
+mps -kur xorg
+
 mps -kur xfce4
 
 mps -kurul /root/ayarlar/gerekli_programlar
