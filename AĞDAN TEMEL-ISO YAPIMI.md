@@ -40,4 +40,4 @@ exit
 
 ./lfs-mekanizma -io
 
-./qemu.sh malfs.iso
+./qemu.sh
