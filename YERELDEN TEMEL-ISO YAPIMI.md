@@ -32,6 +32,12 @@ for i in *.POST; do bash "$i"; done
 
 rm *.POST
 
+//kokdizin kurulum ayarı
+
+cd /var/lib/pkg/DB
+
+grep -rli '/mnt/lfs' * | xargs -i@ sed -i 's/\/mnt\/lfs\///g' @
+
 //initrd yapmak için
 
 cd /root

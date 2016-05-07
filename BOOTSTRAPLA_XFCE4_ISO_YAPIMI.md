@@ -36,6 +36,12 @@ mps -kurul /root/ayarlar/gerekli_programlar
 
 cp /root/ayarlar/.xinitrc.xfce4 /root/.xinitrc
 
+//kokdizin kurulum ayarı
+
+cd /var/lib/pkg/DB
+
+grep -rli '/mnt/lfs' * | xargs -i@ sed -i 's/\/mnt\/lfs\///g' @
+
 //initrd yapmak için
 
 cd /root
