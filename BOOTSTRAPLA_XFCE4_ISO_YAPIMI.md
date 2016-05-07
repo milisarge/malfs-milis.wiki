@@ -64,10 +64,11 @@ exit
 
 //aşağıdaki iki komut ile iso yapılır.
 
+'''
 ./lfs-mekanizma -so
 
 ./lfs-mekanizma -io
-
+'''
 //test etmek için
 
 ./qemu.sh
