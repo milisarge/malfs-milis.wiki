@@ -1,5 +1,6 @@
-//temel derleme ortamının kurulması(rootfs yapmak)
+###temel derleme ortamının kurulması(rootfs yapmak)
 
+```
 cd /sources/milis.git
 
 mkdir -p /mnt/lfs
@@ -25,29 +26,42 @@ cd /tmp
 rm *.PRE
 
 for i in *.POST; do bash "$i"; done
+```
 
-//sorunsuz calisirsa kur-kos betikleri silinebilir.
+sorunsuz calisirsa kur-kos betikleri silinebilir.
 
+```
 rm *.POST
+```
 
-//kokdizin kurulum ayarı
+kokdizin kurulum ayarı
 
+```
 cd /var/lib/pkg/DB
 
 grep -rli '/mnt/lfs' * | xargs -i@ sed -i 's/\/mnt\/lfs\///g' @
+```
 
+temek paket veritabanı almak-yedeğini görmek için
+
+```
 mps -trot
 
-//temek paket veritabanı yedeğini görmek için
-
 mps -trl
+```
 
-//derleme ortamı hazırlanmış olur.istediğimiz zaman "./lfs-mekanizma -cg" komutu ile ortama girebiliriz.
+derleme ortamı hazırlanmış olur.istediğimiz zaman "./lfs-mekanizma -cg" komutu ile ortama girebiliriz.
 
+```
 exit
+```
 
+```
 ./lfs-mekanizma -ui
+```
 
-//yaptıktan sonra ortamı taşınabilir sıkıştırma yapabiliriz.
+yaptıktan sonra ortamı taşınabilir sıkıştırma yapabiliriz.
 
+```
 mksquashfs /mnt/lfs milis_derlemeortami.sfs -comp xz
+```
