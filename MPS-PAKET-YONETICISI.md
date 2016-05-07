@@ -1,8 +1,9 @@
-MPS (Milis Paket Sistemi)
+###MPS (Milis Paket Sistemi)
 
 Mps Milis işletim sisteminin kendine özgü sıfırdan bash betik dilinde yazılmış paket yöneticisidir.
 Mps ile talimatnamedeki talimatları kullanarak paket üretebilir,paket kurabilir kaldırabilir ve güncelleyebilirsiniz.
 
+```
 mps -G					ikili paket veritabanini gunceller
 
 mps -Ggit				git sunucusundan talimatname ve sistem gunceller
@@ -20,3 +21,4 @@ mps -kk    paket_ismi	ilgili paketin kurulu olma durumunu verir
 mps -d     paket_ismi	ilgili paketin talimat dosyasına göre sadece derler,paketler
 
 mps -derle paket_ismi	ilgili paketin talimat dosyasına göre bagimliliklariyla beraber derler,paketler ve kurar.
+```
