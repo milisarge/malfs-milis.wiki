@@ -42,7 +42,7 @@ cd /var/lib/pkg/DB
 grep -rli '/mnt/lfs' * | xargs -i@ sed -i 's/\/mnt\/lfs\///g' @
 ```
 
-temek paket veritabanı almak-yedeğini görmek için
+temel paket veritabanı almak-yedeğini görmek için
 
 ```
 mps -trot
